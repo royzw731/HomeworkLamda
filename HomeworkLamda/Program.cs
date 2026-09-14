@@ -2,7 +2,7 @@
 
 namespace HomeworkLamda
 {
-    public class Program
+    public class Program//////
     {
        public static bool IsExcellent(Student student)
         {
